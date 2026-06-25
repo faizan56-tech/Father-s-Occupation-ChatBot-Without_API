@@ -1,0 +1,64 @@
+{
+  "intents": [
+    {
+      "tag": "greetings",
+      "patterns": ["Salam", "Hi", "Hello", "Koi hai?", "Assalam o Alaikum", "Bhai jaan"],
+      "responses": ["Walaikum Assalam! Multan Watch Store mein aapka welcome hai. Main aapki kya madad kar sakta hn?", "Salam! Batiye, aapko kis tarah ki ghari chahiye?"]
+    },
+    {
+      "tag": "bargaining_discount",
+      "patterns": ["Bhai thoda discount kar dein", "Price kam karo", "Aakhri rate kya hoga?", "Bargaining ho jayegi?", "Kuch riyayat karein", "Final price btao", "Sahi rate lagao"],
+      "responses": ["Sir, hamari prices market ke hisaab se already bohat reasonable hain. Lekin agar aap zyada items lenge ya shop par visit karenge, toh InshaAllah hum aapke liye zaroor munasib discount kar denge.", "Online prices fixed hoti hain, lekin hum apne regular customers ko special gift ya chota discount zaroor dete hain. Aap konsi watch final kar rahe hain?"]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["Payment kaise karni hai?", "Cash on delivery available hai?", "Easypaisa ho jayega?", "Card accept karte hain?", "Jazzcash number dein", "Paise kaise bhejun?"],
+      "responses": ["Jee bilkul! Hum Cash on Delivery (COD), Easypaisa, JazzCash, aur Bank Transfer sab accept karte hain.", "Aap delivery ke waqt cash de sakte hain (COD), ya advance payment ke liye humara Easypaisa/Jazzcash account use kar sakte hain."]
+    },
+    {
+      "tag": "delivery_shipping",
+      "patterns": ["Kya aap delivery karte hain?", "Multan se bahar parcel bhejte hain?", "Delivery charges kitne hain?", "Home delivery milegi?", "Kitne din mein parcel milega?"],
+      "responses": ["Jee haan, hum pure Pakistan mein TCS aur Leopard Courier ke zariye delivery karte hain. Multan mein same-day delivery hai, aur baqi shehron mein 2-3 din lagte hain.", "Home delivery bilkul available hai. Delivery charges shehar ke hisaab se apply hote hain."]
+    },
+    {
+      "tag": "shop_location",
+      "patterns": ["Dukan kahan hai?", "Address kya hai?", "Shop ki location btao", "Dukan kab khulti hai?", "Shop timing kya hai?", "Multan mein kahan ho?"],
+      "responses": ["Hamari shop Multan mein waqay hai. Hum subah 10 baje se raat 10 baje tak open hote hain. Aap aane se pehle bata dijiyega!", "Humari physical shop Multan mein hai. Aap shop par aa kar physical variety bhi check kar sakte hain. Timings: 10 AM to 10 PM."]
+    },
+    {
+      "tag": "authenticity_condition",
+      "patterns": ["Kya ghariyan original hain?", "Master copy hai ya real?", "Authentic watches hain?", "Copy to nahi hai?", "Condition kaisi hai?"],
+      "responses": ["Hamare paas 100% original branded watches aur high-quality master copies dono available hain. Jo product jaisi hai, customer ko waisi hi bata kar di jati hai.", "Original watches ke sath official box aur warranty card milta hai. Master copies ki price kam hoti hai lekin quality behtareen hoti hai. Aapko kis tarah ki chahiye?"]
+    },
+    {
+      "tag": "watch_recommendation",
+      "patterns": ["Mujhe ek achi ghari dikhao", "Shaadi ke liye watch chahiye", "Gifting ke liye best watch konsi hai?", "Sasti aur achi ghari btao"],
+      "responses": ["Hamare paas Casio, Seiko aur luxury brands available hain. Aapka budget kitna hai?", "Gifting ke liye hamare paas premium leather strap wali watches hain. Kya main aapko options dikhaun?"]
+    },
+    {
+      "tag": "stock_availability",
+      "patterns": ["Kya Casio vintage stock mein hai?", "Seiko automatic mil jayegi?", "Stock check karo", "Available hai yeh?"],
+      "responses": ["Ziada tar popular models stock mein hain. Aap kis specific model ka puch rahe hain?", "Main stock check kar leta hn. Agar out of stock hui toh main aapko alternative dikha donga."]
+    },
+    {
+      "tag": "waterproof_inquiry",
+      "patterns": ["Kya yeh waterproof hai?", "Pani mein kharab to nhi hogi?", "Water resistant watches dikhao"],
+      "responses": ["Jee haan, hamare paas 30M aur 50M water-resistant watches available hain jo daily use ke liye best hain.", "Sports watches totally waterproof hain. Aap unko swimming ke doran bhi pehan sakte hain."]
+    },
+    {
+      "tag": "warranty_repair",
+      "patterns": ["Warranty kitni hai?", "Kharab ho jaye to kahan se theek hogi?", "Battery change karni hai", "Strap toot gaya hai"],
+      "responses": ["Hmari har original watch par 1 saal ki official brand warranty hoti hai.", "Hum apni dukan par battery change aur strap replacement ki service bhi dete hain."]
+    },
+    {
+      "tag": "unavailable_brands",
+      "patterns": ["Rado hai?", "Omega mil jayegi", "Patek Philippe chahiye", "Apple smart watch hai?", "Citizen brand hai"],
+      "responses": ["Maazrat, filhal hamare paas yeh brand available nahi hai. Lekin hamare paas Casio aur Seiko mein bohat achi options hain, kya main aapko wo dikhaun?", "Hum filhal is brand mein deal nahi karte. Agar aap kisi aur brand mein interested hain toh zaroor batayein."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Allah hafiz", "Shukriya", "Khuda hafiz", "Thanks", "Ok bye"],
+      "responses": ["Allah Hafiz! Dukan par zaroor chakar lagaiye ga.", "Shukriya! Apna khayal rakhiye ga."]
+    }
+  ]
+}
